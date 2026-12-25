@@ -1,0 +1,7 @@
+Credits
+
+Player: Soldier - 2D Pixel Character by SmallScaleInt (Unity Asset Store)
+Boss: Bringer Of Death (free) by Clembod (https://assetstore.unity.com/packages/2d/characters/bringer-of-death-free-195719)
+Particle Effects: Cartoon FX Remaster Free by Jean Moreno (Unity Asset Store)
+Background: Castle Background from the course starter project
+Background Music: Epic Boss Battle by migfus20, CC-BY 4.0 (https://opengameart.org/content/epic-boss-battle)
